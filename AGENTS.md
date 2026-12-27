@@ -3,6 +3,16 @@
 Leia também o [README.md](README.md) e, antes de mudar comportamento,
 [vpn.md](https://github.com/manoxum/bindnet/blob/main/docs/SoT/vpn.md), secção «Rede interna (SNX)».
 
+## Os dois maiores desafios
+
+Vêm antes de qualquer função nova e nunca se dão por concluídos
+([regra completa](https://github.com/manoxum/bindnet/blob/main/AGENTS.md)):
+
+1. **Latência e qualidade**: só as redes anunciadas passam por aqui; o resto não pode ganhar atraso.
+2. **Segurança**: dá acesso à rede interna de uma organização: só aos dispositivos escolhidos e nunca com credenciais nos logs.
+
+Quem mexer no caminho da imagem, do som ou do controle mede **antes e depois**; se piorar, não se entrega.
+
 ## Segurança — leia antes de agir
 
 **Nunca sem confirmação explícita do utilizador:**

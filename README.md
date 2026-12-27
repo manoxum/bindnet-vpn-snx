@@ -7,6 +7,14 @@ resto da internet não passa por aqui. Desenho e limites em
 
 **Ainda não foi testado contra um gateway real.**
 
+## Os dois maiores desafios
+
+Vêm antes de qualquer função nova e nunca se dão por concluídos
+([regra completa](https://github.com/manoxum/bindnet/blob/main/AGENTS.md)):
+
+1. **Latência e qualidade**: só as redes anunciadas passam por aqui; o resto não pode ganhar atraso.
+2. **Segurança**: dá acesso à rede interna de uma organização: só aos dispositivos escolhidos e nunca com credenciais nos logs.
+
 ## Software de terceiros
 
 `client/snx_install_linux30.sh` é o instalador da Check Point (build 800010003): software
